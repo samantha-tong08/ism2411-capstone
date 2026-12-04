@@ -8,8 +8,9 @@ Business Questions:
 2. Which vendors make up a big part of spending (10% or more) in almost every department, and which ones make up only a few departments?
 3. Which payment terms (Net 15, 30, and 60) are more common in specific payment windows (days to pay ranges)?
 
-AI Disclosure: I attest that this project was assisted with the use of generative AI (Claude and Gemini)
-I used it to tell me how many rows were missing values/copies and help me reword my questions so they were clearer.
+AI Disclosure: I attest that this project was assisted with the use of generative AI (Claude and Gemini).
+I used Claude to tell me how many rows were missing values/copies in the CLEAN section and calculate the percentages for questions 1 and 3 so I can answer my findings.
+I used Gemini to help me reword my questions so they were clearer.
 """
 
 import pandas as pd
@@ -131,7 +132,7 @@ plt.tight_layout()
 plt.savefig("q2_vendor_departments_over_10pct.png", dpi=150)
 plt.show()
 
-# Only two vendors (Meridian Advisory and Northgate Counseling) make up 10% or more of the spend in almost every department, with 5 out of 6 departments spending on Meridian Advisory and 4 out of 6 departments spending on NorthGate Counseling. 
+# Only two vendors (Meridian Advisory and Northgate Counseling) make up 10% or more of the spending in almost every department, with 5 out of 6 departments spending on Meridian Advisory and 4 out of 6 departments spending on NorthGate Counseling. 
 # 50% (3 out of 6) departments spent on Ledgerly Cloud and from Cobalt Software Co to Skyway Air Partners, only 1 to 2 departments spent on them.
 
 # ── 7. BUSINESS QUESTION 3 ────────────────────────────────────
