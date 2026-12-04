@@ -5,8 +5,10 @@ Date: 12/2/2026
 
 Business Questions:
 1. Which department spends the most on expensive things (anything over $5,000)?
-2. Which vendors make up a big part of spending (10% or more) in almost every department, and which ones make up only a few departments?
-3. Which payment terms (Net 15, 30, and 60) are more common in specific payment windows (days to pay ranges)?
+2. Which vendors make up a big part of spending (10% or more) in almost every department, 
+and which ones make up only a few departments?
+3. Which payment terms (Net 15, 30, and 60) are more common in specific payment windows 
+(days to pay ranges)?
 
 AI Disclosure: I attest that this project was assisted with the use of generative AI (Claude and Gemini).
 I used Claude to tell me how many rows were missing values/copies in the CLEAN section and calculate the percentages for questions 1 and 3 so I can answer my findings.
